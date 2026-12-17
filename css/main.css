@@ -378,6 +378,11 @@ img { display: block; max-width: 100%; }
   margin: 36px 0 10px;
   color: var(--c-primary);
 }
+.privacy-page h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 24px 0 6px;
+}
 .privacy-page p {
   font-size: 0.95rem;
   color: var(--c-text-muted);
